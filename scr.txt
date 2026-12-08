@@ -2,11 +2,11 @@ Name: fw_bin
 Outgoing License: LA_OPT_Online_Code_Hosting
 License File: LICENSE.txt
 Version:
-         18.99.8.p186(rw61x)
-         18.99.8.p186(iw610x)
-         18.99.8.p186(iw612)
-         16.92.21.p169(iw416)
-         16.92.21.p156.4(SD8987)
+         18.99.8.p205(rw61x)
+         18.99.8.p205(iw610x)
+         18.99.8.p205(iw612)
+         16.92.21.p171(iw416)
+         16.92.21.p156.5(SD8987)
 Format: Binary
 Description: CPU1 and CPU2 firmware binaries and libcsi static library
 Location: https://github.com/NXP/wifi_nb_fw

@@ -7,7 +7,6 @@ analyze_paths:
   - "**/*.c"
   - "**/*.h"
   - "**/*.py"
-  - scr.txt
 
 skip_paths:
   - "**/*.bin"
@@ -24,11 +23,6 @@ code_quality:
   cwe: [CWE-119, CWE-120, CWE-125, CWE-787]
 
 review_focus:
-  # Version metadata — must be updated on every firmware binary update
-  - pattern: scr.txt
-    reason: >
-      Firmware version record — verify version numbers are updated for all changed SoCs
-      and that versions are consistent with the binary files included in the PR.
 
   # C header/source wrappers — must stay in sync with the corresponding .bin/.bin.se files
   - pattern: "**/*.h"
